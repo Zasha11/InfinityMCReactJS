@@ -1,0 +1,70 @@
+.prose {
+  color: #67594e;
+  font-size: 1rem;
+  line-height: 1.95;
+  overflow-wrap: anywhere;
+}
+
+.prose p {
+  margin: 0 0 1.5rem;
+}
+
+.prose p:empty {
+  display: none;
+}
+
+.prose strong {
+  color: #38251b;
+  font-weight: 650;
+}
+
+.prose ul,
+.prose ol {
+  padding-left: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.prose ul {
+  list-style: disc;
+}
+
+.prose ol {
+  list-style: decimal;
+}
+
+.prose li {
+  padding-left: 0.25rem;
+  margin: 0.65rem 0;
+}
+
+.tableScroll {
+  width: 100%;
+  overflow-x: auto;
+  margin: 2rem 0;
+  border: 1px solid #deca9e;
+  border-radius: 0.25rem;
+}
+
+.tableScroll:focus-visible {
+  outline: 3px solid #805d26;
+  outline-offset: 4px;
+}
+
+.tableScroll table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 36rem;
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+.tableScroll td,
+.tableScroll th {
+  padding: 0.875rem;
+  border: 1px solid #e9e0d5;
+  vertical-align: top;
+}
+
+.tableScroll tr:nth-child(odd) {
+  background: #fbf3e2;
+}

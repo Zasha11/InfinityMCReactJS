@@ -1,0 +1,61 @@
+export const niceClassificationHref =
+  "/services/intellectual-property/trademark/nice-classification";
+export const niceClassificationResources = {
+  ninthEdition:
+    "https://www.wipo.int/documents/d/classification-nice/docs-en-9engp2.pdf",
+  current: "https://www.wipo.int/en/web/classification-nice",
+  myipo: "https://www.myipo.gov.my/applying-for-a-trademark/",
+};
+// Historical class descriptions from the original guide, with spelling corrected.
+// Legal services are placed in Class 45 in accordance with WIPO's ninth edition.
+export const niceClassDescriptions = [
+  "Chemicals for industry, science, photography, agriculture, horticulture and forestry; unprocessed artificial resins and plastics; manures; fire-extinguishing compositions; tempering and soldering preparations; food-preserving chemicals; tanning substances; industrial adhesives.",
+  "Paints, varnishes and lacquers; preservatives against rust and wood deterioration; colorants and mordants; raw natural resins; metal foil and powder for painters, decorators, printers and artists.",
+  "Laundry bleaching preparations and other laundry substances; cleaning, polishing, scouring and abrasive preparations; soaps; perfumery, essential oils, cosmetics, hair lotions and dentifrices.",
+  "Industrial oils and greases; lubricants; dust-absorbing, wetting and binding compositions; fuels, including motor spirit, and illuminants; lighting candles and wicks.",
+  "Pharmaceutical and veterinary preparations; medical sanitary preparations; dietetic substances for medical use and baby food; plasters and dressing materials; dental filling materials and dental wax; disinfectants; vermin-destroying preparations; fungicides and herbicides.",
+  "Common metals and alloys; metal building materials and transportable buildings; metal railway-track materials; non-electric common-metal cables and wires; ironmongery and small metal hardware; metal pipes and tubes; safes; common-metal goods not in other classes; ores.",
+  "Machines and machine tools; motors and engines other than for land vehicles; machine coupling and transmission components other than for land vehicles; agricultural implements other than hand-operated ones; egg incubators.",
+  "Hand-operated tools and implements; cutlery; side arms; razors.",
+  "Scientific, nautical, surveying, photographic, cinematographic, optical, weighing, measuring, signalling, checking, life-saving and teaching apparatus and instruments; apparatus for conducting, switching, transforming, accumulating, regulating or controlling electricity; sound or image recording, transmission and reproduction apparatus; magnetic data carriers and recording discs; vending machines and coin-operated mechanisms; cash registers, calculating machines, data-processing equipment and computers; fire-extinguishing apparatus.",
+  "Surgical, medical, dental and veterinary apparatus and instruments; artificial limbs, eyes and teeth; orthopaedic articles; suture materials.",
+  "Apparatus for lighting, heating, steam generation, cooking, refrigeration, drying, ventilation, water supply and sanitary purposes.",
+  "Vehicles and apparatus for travel by land, air or water.",
+  "Firearms, ammunition and projectiles; explosives; fireworks.",
+  "Precious metals and alloys, and goods of or coated with precious metals not in other classes; jewellery and precious stones; horological and chronometric instruments.",
+  "Musical instruments.",
+  "Paper, cardboard and goods made from them not in other classes; printed matter; bookbinding materials; photographs; stationery; stationery or household adhesives; artists' materials; paintbrushes; typewriters and office requisites other than furniture; instructional and teaching materials other than apparatus; plastic packaging materials not in other classes; printers' type and printing blocks.",
+  "Rubber, gutta-percha, gum, asbestos and mica, and goods made from them not in other classes; extruded plastics for manufacture; packing, stopping and insulating materials; flexible non-metal pipes.",
+  "Leather and imitation leather, and goods made from them not in other classes; animal skins and hides; trunks and travelling bags; umbrellas, parasols and walking sticks; whips, harness and saddlery.",
+  "Non-metal building materials; rigid non-metal building pipes; asphalt, pitch and bitumen; transportable non-metal buildings; non-metal monuments.",
+  "Furniture, mirrors and picture frames; goods not in other classes made of wood, cork, reed, cane, wicker, horn, bone, ivory, whalebone, shell, amber, mother-of-pearl, meerschaum, substitutes for these materials, or plastics.",
+  "Household and kitchen utensils and containers, other than precious-metal or precious-metal-coated ones; combs and sponges; brushes other than paintbrushes; brush-making materials; cleaning articles; steel wool; unworked or semi-worked glass other than building glass; glassware, porcelain and earthenware not in other classes.",
+  "Ropes, string, nets, tents, awnings, tarpaulins, sails, sacks and bags not in other classes; padding and stuffing materials other than rubber or plastics; raw fibrous textile materials.",
+  "Yarns and threads for textile use.",
+  "Textiles and textile goods not in other classes; bed and table covers.",
+  "Clothing, footwear and headgear.",
+  "Lace, embroidery, ribbons and braid; buttons, hooks and eyes, pins and needles; artificial flowers.",
+  "Carpets, rugs, mats, matting, linoleum and other existing-floor coverings; non-textile wall hangings.",
+  "Games and playthings; gymnastic and sporting articles not in other classes; Christmas-tree decorations.",
+  "Meat, fish, poultry and game; meat extracts; preserved, dried and cooked fruits and vegetables; jellies, jams and compotes; eggs, milk and milk products; edible oils and fats.",
+  "Coffee, tea, cocoa, sugar, rice, tapioca, sago and artificial coffee; flour and cereal preparations; bread, pastry, confectionery and ices; honey and treacle; yeast and baking powder; salt and mustard; vinegar, sauces and condiments; spices; ice.",
+  "Agricultural, horticultural and forestry products and grains not in other classes; live animals; fresh fruits and vegetables; seeds, natural plants and flowers; animal foodstuffs; malt.",
+  "Beers; mineral and aerated waters and other non-alcoholic drinks; fruit drinks and juices; syrups and other beverage-making preparations.",
+  "Alcoholic beverages other than beers.",
+  "Tobacco; smokers' articles; matches.",
+  "Advertising; business management; business administration; office functions.",
+  "Insurance; financial affairs; monetary affairs; real-estate affairs.",
+  "Building construction, repair and installation services.",
+  "Telecommunications.",
+  "Transport; packaging and storage of goods; travel arrangement.",
+  "Treatment of materials.",
+  "Education and training; entertainment; sporting and cultural activities.",
+  "Scientific and technological services, including related research and design; industrial analysis and research; computer hardware and software design and development.",
+  "Food and drink services; temporary accommodation.",
+  "Medical and veterinary services; hygienic and beauty care for people or animals; agriculture, horticulture and forestry services.",
+  "Legal services; security services protecting property and individuals; personal and social services provided by others to meet individuals' needs.",
+];
+export const niceClasses = niceClassDescriptions.map((description, index) => ({
+  number: index + 1,
+  description,
+}));
